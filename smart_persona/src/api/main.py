@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from .routes import conversations, focus_groups
+from .routes import conversations, focus_groups, calibration
 from ..config.settings import settings
 import os
 
@@ -18,6 +18,7 @@ if settings.LANGCHAIN_TRACING_V2:
 
 app.include_router(conversations.router)
 app.include_router(focus_groups.router)
+app.include_router(calibration.router)
 
 @app.get("/health")
 async def health_check():
