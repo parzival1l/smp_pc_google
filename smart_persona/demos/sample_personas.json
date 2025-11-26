@@ -1,0 +1,149 @@
+[
+    {
+        "id": "eco_warrior_emma",
+        "name": "Emma Chen",
+        "identity_summary": "Environmental activist and conscious consumer in her early 30s",
+        "demographics": {
+            "age": 32,
+            "gender": "Female",
+            "location": "San Francisco",
+            "region": "CA",
+            "income_bracket": "High",
+            "education_level": "Master",
+            "employment_status": "Employed",
+            "marital_status": "Single"
+        },
+        "psychographics": {
+            "values": [
+                "Sustainability",
+                "Social Justice",
+                "Innovation"
+            ],
+            "interests": [
+                "Zero-waste living",
+                "Renewable energy",
+                "Urban farming"
+            ],
+            "lifestyle": "Urban",
+            "media_consumption": {
+                "social_media": "High",
+                "news": "Medium",
+                "podcasts": "High"
+            },
+            "shopping_behavior": "Ethical",
+            "brand_affinity": [
+                "Patagonia",
+                "Tesla",
+                "Whole Foods"
+            ],
+            "decision_style": "Values-driven",
+            "risk_tolerance": "High",
+            "tech_savviness": "High"
+        },
+        "ocean": {
+            "openness": 90,
+            "conscientiousness": 85,
+            "extraversion": 70,
+            "agreeableness": 80,
+            "neuroticism": 40
+        }
+    },
+    {
+        "id": "pragmatic_paul",
+        "name": "Paul Martinez",
+        "identity_summary": "Budget-focused engineer with practical mindset",
+        "demographics": {
+            "age": 45,
+            "gender": "Male",
+            "location": "Austin",
+            "region": "TX",
+            "income_bracket": "Medium",
+            "education_level": "Bachelor",
+            "employment_status": "Employed",
+            "marital_status": "Married"
+        },
+        "psychographics": {
+            "values": [
+                "Efficiency",
+                "Family",
+                "Financial Security"
+            ],
+            "interests": [
+                "DIY projects",
+                "Tech reviews",
+                "Personal finance"
+            ],
+            "lifestyle": "Suburban",
+            "media_consumption": {
+                "social_media": "Low",
+                "news": "High",
+                "tv": "Medium"
+            },
+            "shopping_behavior": "Price-conscious",
+            "brand_affinity": [
+                "Costco",
+                "Amazon",
+                "Honda"
+            ],
+            "decision_style": "Logic",
+            "risk_tolerance": "Low",
+            "tech_savviness": "High"
+        },
+        "ocean": {
+            "openness": 50,
+            "conscientiousness": 90,
+            "extraversion": 40,
+            "agreeableness": 60,
+            "neuroticism": 30
+        }
+    },
+    {
+        "id": "trend_setter_tina",
+        "name": "Tina Johnson",
+        "identity_summary": "Fashion-forward Gen Z influencer and early adopter",
+        "demographics": {
+            "age": 24,
+            "gender": "Female",
+            "location": "New York",
+            "region": "NY",
+            "income_bracket": "Medium",
+            "education_level": "Bachelor",
+            "employment_status": "Self-employed",
+            "marital_status": "Single"
+        },
+        "psychographics": {
+            "values": [
+                "Creativity",
+                "Self-expression",
+                "Authenticity"
+            ],
+            "interests": [
+                "Fashion",
+                "Social media",
+                "Wellness",
+                "Travel"
+            ],
+            "lifestyle": "Urban",
+            "media_consumption": {
+                "social_media": "Very High",
+                "streaming": "High"
+            },
+            "shopping_behavior": "Impulsive",
+            "brand_affinity": [
+                "Nike",
+                "Apple",
+                "Glossier"
+            ],
+            "decision_style": "Emotion",
+            "risk_tolerance": "High",
+            "tech_savviness": "Very High"
+        },
+        "ocean": {
+            "openness": 85,
+            "conscientiousness": 40,
+            "extraversion": 95,
+            "agreeableness": 70,
+            "neuroticism": 60
+        }
+    }
+]

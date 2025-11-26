@@ -24,6 +24,9 @@ dependencies = [
     "replicate>=0.25.0",
     "langsmith>=0.1.0",
     "langchain-community>=0.0.25",
+    "pytest>=8.0.0",
+    "jupyter>=1.1.1",
+    "ipykernel>=6.29.0",
 ]
 requires-python = ">=3.11"
 readme = "README.md"

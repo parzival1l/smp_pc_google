@@ -2,13 +2,23 @@ from pydantic import BaseModel
 from typing import List, Dict, Optional
 from datetime import datetime
 
+class CalibrationQuestion(BaseModel):
+    """A question in a calibration study"""
+    id: str
+    text: str
+    type: str = "open"  # "open", "likert", "multiple_choice"
+    topic: Optional[str] = None
+    human_stats: Optional[Dict[str, float]] = None  # Distribution of human responses
+
 class CalibrationStudy(BaseModel):
     """Historical study data for calibration"""
-    study_id: str
-    study_type: str  # "focus_group", "survey", "interview"
-    conducted_at: datetime
-    questions: List[dict]  # {id, text, type, topic}
-    participants: List[dict]  # {id, demographics, responses}
+    id: str
+    name: str
+    description: str
+    study_type: str = "survey"  # "focus_group", "survey", "interview"
+    conducted_at: datetime = datetime.utcnow()
+    questions: List[CalibrationQuestion]
+    participants: Optional[List[dict]] = None  # {id, demographics, responses}
 
 class HistoricalStudyDatabase:
     """
@@ -20,12 +30,12 @@ class HistoricalStudyDatabase:
     def __init__(self):
         self._studies: Dict[str, CalibrationStudy] = {}
 
-    async def get_study(self, study_id: str) -> CalibrationStudy:
+    def get_study(self, study_id: str) -> CalibrationStudy:
         """Get study by ID"""
         if study_id not in self._studies:
             raise ValueError(f"Study {study_id} not found")
         return self._studies[study_id]
 
-    async def save_study(self, study: CalibrationStudy):
+    def save_study(self, study: CalibrationStudy):
         """Save study data"""
-        self._studies[study.study_id] = study
+        self._studies[study.id] = study
